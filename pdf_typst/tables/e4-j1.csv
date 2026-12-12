@@ -1,0 +1,4 @@
+platform,clock period (ns),worst setup slack (ns),total power (W),area (um^2)
+sky130hd,7.00,0.34,1.12e-03,9978
+nangate45,7.00,3.26,2.54e-04,2016
+asap7,7.00,3.74,5.71e-05,161
